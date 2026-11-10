@@ -87,11 +87,11 @@
 <!-- START_PROJECT_LIST -->
 | Проект | Описание | ⭐ Звёзды | 🛠 Язык |
 |--------|----------|-----------|---------|
+| [Gigalearn](https://github.com/lavren007/Gigalearn) | Данный проект представляет собой web-приложение для управления онлайн-курсами... | 1 | Java |
 | [BookingCore](https://github.com/lavren007/BookingCore) | Микросервисная система бронирования отелей на Spring Boot 3.5.6, Spring Cloud... | 1 | Java |
 | [Service_and_AppArchitecture](https://github.com/lavren007/Service_and_AppArchitecture) | Сессионное задание | 1 | — |
 | [youtalk](https://github.com/lavren007/youtalk) | YouTalk Сессионное задание по основам frontend-разработки | 1 | HTML |
 | [wb_parser_bot](https://github.com/lavren007/wb_parser_bot) | Telegram-бот для парсинга отзывов и вопросов с Wildberries. | 1 | Python |
-| [domtut](https://github.com/lavren007/domtut) | Сайт по бронированию жилья в г. Казань | 1 | HTML |
 <!-- END_PROJECT_LIST -->
 
 ---
