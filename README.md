@@ -87,11 +87,11 @@
 <!-- START_PROJECT_LIST -->
 | Проект | Описание | ⭐ Звёзды | 🛠 Язык |
 |--------|----------|-----------|---------|
+| [mocroservice-go](https://github.com/lavren007/mocroservice-go) | Отчет по домашнему заданию: высоконагруженный микросервис на Go | 1 | Go |
 | [Final-k8s](https://github.com/lavren007/Final-k8s) | Итоговый проект. Разработка и развертывание ИИ-приложения в Kubernetes | 1 | Java |
 | [Gigalearn](https://github.com/lavren007/Gigalearn) | Данный проект представляет собой web-приложение для управления онлайн-курсами... | 1 | Java |
 | [BookingCore](https://github.com/lavren007/BookingCore) | Микросервисная система бронирования отелей на Spring Boot 3.5.6, Spring Cloud... | 1 | Java |
 | [Service_and_AppArchitecture](https://github.com/lavren007/Service_and_AppArchitecture) | Сессионное задание | 1 | — |
-| [youtalk](https://github.com/lavren007/youtalk) | YouTalk Сессионное задание по основам frontend-разработки | 1 | HTML |
 <!-- END_PROJECT_LIST -->
 
 ---
