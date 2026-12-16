@@ -87,7 +87,7 @@
 <!-- START_PROJECT_LIST -->
 | Проект | Описание | ⭐ Звёзды | 🛠 Язык |
 |--------|----------|-----------|---------|
-| [JS-project](https://github.com/lavren007/JS-project) |  | 1 | HTML |
+| [JS-project](https://github.com/lavren007/JS-project) | Итоговый проект (сессионное задание). Разработка на JavaScript | 1 | HTML |
 | [ui-autotest](https://github.com/lavren007/ui-autotest) | Проект содержит примеры автоматизированных UI‑тестов для веб‑приложения и моб... | 1 | Java |
 | [Go-AI-k8s](https://github.com/lavren007/Go-AI-k8s) | Разработка и развертывание высоконагруженного сервиса с ИИ-оптимизацией на Go... | 1 | Go |
 | [mocroservice-go](https://github.com/lavren007/mocroservice-go) | Отчет по домашнему заданию: высоконагруженный микросервис на Go | 1 | Go |
